@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/configurable-tooltips",
+    "sources": "https://github.com/Leclowndu93150/Configurable-Tooltips"
+  },
+  "license": "${license}",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.leclowndu93150.hideattributetooltip.Hideattributetooltip"
+    ]
+  },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "forgeconfigapiport": "*",
+    "minecraft": "~26.1",
+    "java": ">=${java_version}"
+  }
+}
